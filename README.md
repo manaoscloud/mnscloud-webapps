@@ -165,7 +165,7 @@ sudo ./scripts/update-webapps.sh --env /etc/mnscloud/webapps/webapps.env --app p
 ```
 
 Single-app jobs for web clients versioned in the control-plane catalog (`mnscloud-phoneweb`,
-`mnscloud-pulse`, `mnscloud-pos`, `mnscloud-infragis-mobile` (app `infragis-mobile` at `/infragis-mobile/`), `mnscloud-customer-portal`, `mnscloud-website`) also carry the catalog
+`mnscloud-pulse`, `mnscloud-pos`, `mnscloud-infragis-mobile` (app `infragis-mobile` at `/infragis-mobile/`), `mnscloud-conversations-app` (app `conversations-app` at `/conversations-app/`), `mnscloud-customer-portal`, `mnscloud-website`) also carry the catalog
 `artifactSha256`; the Agent passes it as `--app-sha256` and the install is refused unless the
 downloaded artifact matches it, in addition to the release `.sha256` sidecar. A pinned digest
 requires `--app` and an explicit `--app-ref` tag, and an already active release whose recorded
@@ -268,6 +268,7 @@ MNSCLOUD_ENABLE_WEBAPPS_PROXY=true
 MNSCLOUD_WEBAPPS_UPSTREAM=http://<webapps-private-ip>:8080
 MNSCLOUD_PHONEWEB_PATH=/phoneweb/
 MNSCLOUD_PULSE_PATH=/pulse/
+MNSCLOUD_CONVERSATIONS_APP_PATH=/conversations-app/
 ```
 
 Expose the website by pointing the edge website upstream at the same listener. The webapps side
