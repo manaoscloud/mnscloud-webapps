@@ -10,6 +10,7 @@ public internet
        -> /phoneweb/   -> mnscloud-webapps (path-based app)
        -> /pulse/      -> mnscloud-webapps (path-based app)
        -> /pos/        -> mnscloud-webapps (path-based app, online-only POS)
+       -> /conversations-app/ -> mnscloud-webapps (path-based app, installable PWA)
        -> any website domain -> mnscloud-webapps (root app, answers any Host)
 ```
 
